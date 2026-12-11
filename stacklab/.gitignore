@@ -1,7 +1,0 @@
-node_modules
-.next
-generated
-.pgdata
-*.log
-.env.local
-.DS_Store

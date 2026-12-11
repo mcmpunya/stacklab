@@ -1,0 +1,36 @@
+{
+  "node": {
+    "60d4ad65ddde2ede03b4b277a22b7507d6eb944e5a": {
+      "workers": {
+        "app/page": {
+          "moduleId": "[project]/.next-internal/server/app/page/actions.mjs { ACTIONS_MODULE0 => \"[project]/app/todos/actions.ts [app-rsc] (ecmascript)\" } [app-rsc] (server actions loader, ecmascript)",
+          "async": true
+        }
+      },
+      "filename": "app/todos/actions.ts",
+      "exportedName": "toggleTodo"
+    },
+    "40dbf2bfaa0a616fedade6d4ee7b19f9e5c0df7ccb": {
+      "workers": {
+        "app/page": {
+          "moduleId": "[project]/.next-internal/server/app/page/actions.mjs { ACTIONS_MODULE0 => \"[project]/app/todos/actions.ts [app-rsc] (ecmascript)\" } [app-rsc] (server actions loader, ecmascript)",
+          "async": true
+        }
+      },
+      "filename": "app/todos/actions.ts",
+      "exportedName": "deleteTodo"
+    },
+    "40f541a6ca9b3ad4ef8367ceb770163313694c9f35": {
+      "workers": {
+        "app/page": {
+          "moduleId": "[project]/.next-internal/server/app/page/actions.mjs { ACTIONS_MODULE0 => \"[project]/app/todos/actions.ts [app-rsc] (ecmascript)\" } [app-rsc] (server actions loader, ecmascript)",
+          "async": true
+        }
+      },
+      "filename": "app/todos/actions.ts",
+      "exportedName": "addTodo"
+    }
+  },
+  "edge": {},
+  "encryptionKey": "OVWngzCJ9PgrxF23+BLBJ01LqOMfkHEXO+5MLivtrAY="
+}
